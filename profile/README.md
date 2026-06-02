@@ -1,4 +1,6 @@
-<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/e1b405d5-d704-4259-b55a-8aca4c730dfe" />
+<p align="center">
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/e1b405d5-d704-4259-b55a-8aca4c730dfe" />
+</p>
 
 > ## TheWkndLabs
 > 
